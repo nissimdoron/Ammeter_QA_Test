@@ -44,3 +44,7 @@ Error handling: failed measurements are logged and skipped, not fatal (test_fram
 Config-driven testing (bonus): everything — counts, frequency, ports, commands, visualization, results dir — lives in config.yaml.
 
 Fix errors in existing infrastructure: besides the command bugs, the logger never wrote to file (handler was never attached — fixed at logger.py:23-28), and the framework stub used Dict without importing it.
+
+Note:
+
+I didn't use port 5000 as requested in the README file because the port is in use for a localhost purpose (A project that I am working on) 
