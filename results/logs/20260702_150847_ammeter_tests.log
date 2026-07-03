@@ -1,0 +1,6 @@
+2026-07-02 15:08:47,539 - INFO - Starting test for greenlee on port 5001
+2026-07-02 15:08:52,581 - INFO - Result archived to results/20260702_150852_greenlee_28d334ce.json
+2026-07-02 15:08:52,581 - INFO - Starting test for entes on port 5002
+2026-07-02 15:08:57,625 - INFO - Result archived to results/20260702_150857_entes_c50649b7.json
+2026-07-02 15:08:57,625 - INFO - Starting test for circutor on port 5003
+2026-07-02 15:09:02,668 - INFO - Result archived to results/20260702_150902_circutor_fdaf75b7.json
